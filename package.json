@@ -1,0 +1,33 @@
+{
+  "name": "discord-music-bot",
+  "version": "1.0.0",
+  "description": "Bot nhạc Discord với Node.js",
+  "main": "discord-music-bot.js",
+  "scripts": {
+    "start": "node discord-music-bot.js"
+  },
+  "keywords": [
+    "discord",
+    "music",
+    "bot"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.19.0",
+    "@distube/ytdl-core": "^4.16.12",
+    "@snazzah/davey": "^0.1.9",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.6.1",
+    "ffmpeg-static": "^5.3.0",
+    "libsodium-wrappers": "^0.8.2",
+    "play-dl": "^1.9.7",
+    "prism-media": "^1.3.5",
+    "sodium-native": "^5.0.10",
+    "tweetnacl": "^1.0.3",
+    "undici": "^5.28.4",
+    "youtube-dl-exec": "^3.1.1",
+    "youtube-sr": "^4.3.12"
+  }
+}
